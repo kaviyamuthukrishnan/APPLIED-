@@ -1,0 +1,6 @@
+{
+  "name": "FoodWise – Smart Food Waste Management System",
+  "description": "Food Waste Prediction and Redistribution Optimizer Using Fourier Series mathematical analysis, SQLite persistence, and greedy donation centre matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
